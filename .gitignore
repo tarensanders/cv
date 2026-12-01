@@ -45,3 +45,4 @@ _targets
 
 cv/cover_letters/*
 !cv/cover_letters/cover_letter_template.Rmd
+.claude/settings.local.json

@@ -7,7 +7,7 @@ get_gscholar_data_robust <- function(
     warning = function(w) NULL
   )
   # If new data was fetched, save as last good version
-  if (!is.null(out) && nrow(out) > 0) {
+  if (is.data.frame(out) && nrow(out) > 0) {
     saveRDS(out, cache_path)
     return(out)
   }
@@ -28,7 +28,7 @@ get_gscholar_profile_robust <- function(
     error = function(e) NULL,
     warning = function(w) NULL
   )
-  if (!is.null(out) && length(out) > 0) {
+  if (is.list(out) && length(out) > 0) {
     saveRDS(out, cache_path)
     return(out)
   }
