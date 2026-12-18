@@ -5,10 +5,16 @@ employment <-
   tribble(
     ~role, ~start, ~end, ~org, ~details,
     # nolint start
-    "Acting Deputy Director", "2026", "Current",
+    "Dean of Graduate Research", "2026", "Current",
+    "Office of the Deputy Vice-Chancellor (Research and Enterprise), Australian Catholic University",
+    list(),
+    "Professor", "2027", "Current",
     "Institute for Positive Psychology and Education, Australian Catholic University",
     list(),
-    "Associate Professor", "2025", "Current",
+    "Acting Deputy Director", "2026", "2026",
+    "Institute for Positive Psychology and Education, Australian Catholic University",
+    list(),
+    "Associate Professor", "2025", "2026",
     "Institute for Positive Psychology and Education, Australian Catholic University",
     list(),
     "Program Leader", "2021", "Current",
